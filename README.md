@@ -1,0 +1,2 @@
+# Java Email Application
+This is a quick introduction to Java type project building an email application that takes in a first name and last name, prompts for department, then generates a company email. Simple introduction to Java classes.
